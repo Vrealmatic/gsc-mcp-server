@@ -1,0 +1,47 @@
+{
+  "name": "gsc-mcp-server",
+  "version": "1.0.0",
+  "description": "Model Context Protocol (MCP) server for Google Search Console — query analytics, compare periods, and find SEO opportunities from any MCP client.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "gsc-mcp-server": "index.js"
+  },
+  "files": [
+    "index.js",
+    "get-token.js",
+    "config.example.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "get-token": "node get-token.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "google-search-console",
+    "gsc",
+    "seo",
+    "search-analytics",
+    "claude"
+  ],
+  "author": "VN <vnepor@vrealmatic.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Vrealmatic/gsc-mcp-server.git"
+  },
+  "homepage": "https://github.com/Vrealmatic/gsc-mcp-server#readme",
+  "bugs": {
+    "url": "https://github.com/Vrealmatic/gsc-mcp-server/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "googleapis": "^144.0.0"
+  }
+}

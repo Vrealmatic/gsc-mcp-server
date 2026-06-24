@@ -1,0 +1,11 @@
+{
+  "CLIENT_ID": "1234567890-abcdefg.apps.googleusercontent.com",
+  "CLIENT_SECRET": "GOCSPX-xxxxxxxxxxxxxxxxxxxx",
+  "REFRESH_TOKEN": "1//xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+
+  "_comment_single_site": "Use SITE_URL for one property...",
+  "SITE_URL": "https://example.com/",
+
+  "_comment_multiple_sites": "...or replace SITE_URL with SITES for several. The OAuth account must have access to each property.",
+  "SITES": ["https://example.com/", "sc-domain:another-site.com"]
+}

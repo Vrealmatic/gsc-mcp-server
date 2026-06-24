@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Secrets — never commit your real credentials
+config.json
+*.local.json
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+
+.claude/
